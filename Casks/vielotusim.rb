@@ -1,6 +1,6 @@
 cask "vielotusim" do
-  version "2.0.9"
-  sha256 "214bacb46fdb188687d4dffdf73483fa90354b71a6dc21e15d833a59ce4ce0e1"
+  version "2.0.10"
+  sha256 "1c808f5a48aaf6813df03af6ddbd1962899528e264560bf1e10f1dcb71fb925c"
 
   url "https://github.com/stevedat/VieLotus-IM/releases/download/v#{version}/VieLotusIM.pkg"
   name "VieLotusIM"
