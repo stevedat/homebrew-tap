@@ -1,6 +1,6 @@
 cask "nidocut" do
-  version "0.1.0"
-  sha256 "b3ebc1f500001f23f7063e13f336e8991e894dec0db1cb0499713724af24506b"
+  version "0.1.1"
+  sha256 "16724b6e34c7a8a937928b19ad4391eb46159319b38309e31ec7cafaea5165fc"
 
   url "https://github.com/stevedat/nidocut-releases/releases/download/v#{version}/NidoCut-mac-arm64.dmg"
   name "NidoCut"
