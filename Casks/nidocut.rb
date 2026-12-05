@@ -2,10 +2,10 @@ cask "nidocut" do
   version "0.1.0"
   sha256 "b3ebc1f500001f23f7063e13f336e8991e894dec0db1cb0499713724af24506b"
 
-  url "https://github.com/stevedat/nidocut-releases/releases/download/v#{version}/NidoCut-#{version}.dmg"
+  url "https://github.com/stevedat/nidocut-releases/releases/download/v#{version}/NidoCut-mac-arm64.dmg"
   name "NidoCut"
-  desc "AI-Native Video & Audio Studio for macOS"
-  homepage "https://github.com/stevedat/nidocut-releases"
+  desc "Video, Voice & Screen Studio for macOS"
+  homepage "https://tools.nido-holdings.com/#nidocut"
 
   livecheck do
     url :url
