@@ -1,0 +1,34 @@
+Nido Holdings Homebrew Tap — Proprietary Software License
+
+Copyright (c) 2026 NIDO HOLDINGS NEXT GENERATION COMPANY LIMITED.
+All Rights Reserved.
+
+CONFIDENTIAL AND PROPRIETARY
+
+This Homebrew tap repository, including its cask definitions, installation
+metadata, packaging scripts, and accompanying documentation (collectively,
+the "Repository Contents"), is the proprietary property of NIDO HOLDINGS
+NEXT GENERATION COMPANY LIMITED ("Nido Holdings").
+
+1. Permitted Installation Use
+   End users may clone or tap this repository solely via Homebrew for the
+   purpose of installing, verifying, and updating official software releases
+   published by Nido Holdings for their intended platforms.
+
+2. No Open-Source License Granted
+   Except for the limited right in Section 1, no part of the Repository
+   Contents may be copied, reproduced, republished, modified, redistributed,
+   sublicensed, or sold without prior written authorization from Nido Holdings.
+
+3. Independent & Open-Source Software Distributed via Casks
+   Each software package or binary referenced by a cask in this repository is
+   governed strictly by its own license (including any separate open-source
+   license such as GPL-3.0 for VieLotus-IM). Nothing in this license restricts
+   rights granted under an upstream open-source package's own license.
+
+4. No Warranty
+   THE REPOSITORY CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+For licensing inquiries, contact: support@nido-holdings.com
