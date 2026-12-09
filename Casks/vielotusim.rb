@@ -1,8 +1,9 @@
 cask "vielotusim" do
-  version "2.0.11"
-  sha256 "7e399d90ceaa3accc77d6c8c36cefa08c925e4521d7f39dc5d2f7c513fb4a966"
+  version "2.1.0"
+  sha256 "30694fb8d7652ddce61745abb67b2dda3bff62872c1b0f9ed68789c19a6b0a0b"
 
   url "https://github.com/stevedat/VieLotus-IM/releases/download/v#{version}/VieLotusIM.pkg"
+  name "SenBoard"
   name "VieLotusIM"
   name "Sen Việt"
   desc "Native Vietnamese input method"
