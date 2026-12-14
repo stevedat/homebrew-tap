@@ -1,8 +1,8 @@
 cask "nidobox" do
-  arch arm: "arm64", intel: "x64"
+  arch arm: "arm64", intel: "c8336b9582b16912e96121f202d7e78368f6884c039cb79a7c982e9f619ab666"
 
-  version "1.5.19"
-  sha256 arm:   "e729fe484623f299cc31e8a9ac27b1b2f96bf4e0bfa306ddc59b95f9dc73c1fa",
+  version "1.5.20"
+  sha256 arm:   "b348d38f1baeecbf1752a0d6c9bc8fd4d6167bfd615b212f63b3dac16253866c",
          intel: "37fc8cdf34c7f61a356f29aaf8bbf47ebc66e3686bc16f6095eec4e37ed34904"
 
   url "https://github.com/stevedat/nidobox-releases/releases/download/v#{version}/NidoBox-mac-#{arch}.dmg"
