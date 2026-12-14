@@ -1,11 +1,8 @@
 cask "nidoagent" do
-  arch arm: "arm64", intel: "x64"
+  version "1.5.0"
+  sha256 "d5e52b400eabd30399ce0b8248ba66f3274ac8c062c6e79a7ccfb7a99499b4bd"
 
-  version "1.0.0"
-  sha256 arm:   "688f692c89975b727745ba8c5e55663003a3a075b2000df1760f0911eb73b54b",
-         intel: "688f692c89975b727745ba8c5e55663003a3a075b2000df1760f0911eb73b54b"
-
-  url "https://github.com/stevedat/nidoagent-releases/releases/download/v#{version}/NidoAgent-#{version}-#{arch}.dmg"
+  url "https://github.com/stevedat/nidoagent-releases/releases/download/v#{version}/NidoAgent-mac-arm64.dmg"
   name "NidoAgent"
   desc "Autonomous AI Coding IDE, Native APM (NidoPulse) & Apple Remote Control"
   homepage "https://github.com/stevedat/nidoagent-releases"
@@ -16,7 +13,8 @@ cask "nidoagent" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on arch: :arm64
+  depends_on macos: ">= :ventura"
 
   app "NidoAgent.app"
   binary "#{appdir}/NidoAgent.app/Contents/Resources/app.asar.unpacked/out/cli/index.js", target: "nidoagent"
