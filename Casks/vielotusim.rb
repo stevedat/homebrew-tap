@@ -1,6 +1,6 @@
 cask "vielotusim" do
-  version "2.1.5"
-  sha256 "1a9e0f3604889346631d1e4d7e0fd58ac6f76d28e4e4d73b6aca270bf4a727b9"
+  version "2.1.6"
+  sha256 "531811e0b6acd9ced2181cc9f45546a6254743710d8233c25737c2d7afd90b8a"
 
   url "https://github.com/stevedat/VieLotus-IM/releases/download/v#{version}/VieLotusIM.pkg"
   name "SenBoard"
