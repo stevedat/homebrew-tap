@@ -1,9 +1,9 @@
 cask "nidooffice" do
   arch arm: "-arm64", intel: ""
 
-  version "0.13.7"
-  sha256 arm:   "e80ce2931101b614786bf2649487f89362df9a158600ac9ec0b767cfbae3ab80",
-         intel: "9322c7197b15a520138a89a3ed4ea7266c7ef2ef4ef8942c36ba6e52b2fc3c38"
+  version "0.13.8"
+  sha256 arm:   "2c14389a2d0cc65e7a34f84ac00c3abbf40f53f160f8fcd7e8837d848c69aaad",
+         intel: "fb0c946318533a46322652b8139a5fe5d773b3641df281ce8d4536296109adce"
 
   url "https://github.com/stevedat/nidooffice-releases/releases/download/v#{version}/NidoOffice-#{version}#{arch}.dmg"
   name "NidoOffice"
