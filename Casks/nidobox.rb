@@ -1,13 +1,13 @@
 cask "nidobox" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.5.28"
-  sha256 arm:   "cfc35257ab551aa86395d571ecc5383cb98bb2335331a4b6672b0316a4b10720",
-         intel: "e794e8eda426e5e3aeb659b8ed0c75fed71e4926b13296f2d05fb6ced1da5d32"
+  version "1.5.30"
+  sha256 arm:   "f7ee7492270a15096aa7f0dd2fc943659906e82f7857c503f2d555db09aa73cd",
+         intel: "8ac432ada75c5c00c02e2404825aa530f9412e15caf0599d41fac71382e7f15e"
 
   url "https://github.com/stevedat/nidobox-releases/releases/download/v#{version}/NidoBox-mac-#{arch}.dmg"
   name "NidoBox"
-  desc "Kextless NTFS read/write, NidoDrop LAN & Live View, NidoKVM, Capture Studio & OCR suite"
+  desc "LAN file drop, screen share, Capture Studio & OCR, NidoKVM and NTFS suite"
   homepage "https://tools.nido-holdings.com"
 
   livecheck do
